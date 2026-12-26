@@ -1,0 +1,8 @@
+{
+  "name": "Müfredat Atlası",
+  "description": "İlkokul, ortaokul ve lise için Türk müfredatına uyumlu, interaktif görsel laboratuvarlar ve konu özetleri sunan modern eğitim platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
